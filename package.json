@@ -1,0 +1,23 @@
+{
+  "name": "evm-rescue-kit",
+  "version": "1.0.0",
+  "description": "Open Source Tool to Rescue Assets from Compromised/Old EVM Wallets",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "evm",
+    "recovery",
+    "rescue",
+    "whitehat",
+    "security",
+    "wallet-tool"
+  ],
+  "author": "Security Research Team",
+  "license": "MIT",
+  "dependencies": {
+    "colors": "^1.4.0",
+    "ethers": "^6.10.0"
+  }
+}
